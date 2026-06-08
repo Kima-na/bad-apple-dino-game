@@ -1,0 +1,16 @@
+build/
+.venv/
+__pycache__/
+*.pyc
+.vs/
+*.user
+*.suo
+*.opensdf
+*.VC.db
+*.mp4
+!assets/bad-apple.mp4
+*.avi
+*.mov
+*.mkv
+*.dll
+*.exe

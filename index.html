@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bad Apple Dino</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="shell">
+        <section class="stage" aria-label="Bad Apple Dino game">
+            <div class="topbar">
+                <button class="icon-button" id="backButton" type="button" title="Menu">MENU</button>
+                <div class="scoreboard">
+                    <span id="scoreLabel">00000</span>
+                    <span id="bestLabel">HI 00000</span>
+                </div>
+                <label class="volume-control" id="volumeControl">
+                    <span>VOL</span>
+                    <input id="volumeSlider" type="range" min="0" max="100" value="70" aria-label="Apple volume">
+                    <span id="volumeValue">70%</span>
+                </label>
+            </div>
+
+            <canvas id="gameCanvas" width="960" height="360"></canvas>
+
+            <div class="menu" id="menu">
+                <div class="menu-copy">
+                    <h1>DINO GAME</h1>
+                </div>
+                <div class="choices" role="group" aria-label="Dinosaur select">
+                    <button class="choice is-active" type="button" data-dino="classic">
+                        <span class="choice-name">Classic</span>
+                        <span class="choice-preview">▐█▌</span>
+                    </button>
+                    <button class="choice" type="button" data-dino="swift">
+                        <span class="choice-name">Swift</span>
+                        <span class="choice-preview">▟█▙</span>
+                    </button>
+                    <button class="choice" type="button" data-dino="chunk">
+                        <span class="choice-name">Chunk</span>
+                        <span class="choice-preview">▛██</span>
+                    </button>
+                </div>
+                <button class="primary" id="startButton" type="button">Start</button>
+                <button class="secret-button" id="appleButton" type="button" aria-label="apple?">apple?</button>
+            </div>
+
+            <video id="badAppleVideo" src="assets/bad-apple.mp4" preload="auto" playsinline></video>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
